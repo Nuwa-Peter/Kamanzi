@@ -1,0 +1,5 @@
+# Deny access to .txt files
+<Files "*.txt">
+    Order allow,deny
+    Deny from all
+</Files>
